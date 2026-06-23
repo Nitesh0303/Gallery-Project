@@ -34,8 +34,10 @@ const App = () => {
     })
   }
   return (
-    <div className='mx-10 my-10'>
-       <div className='flex flex-wrap gap-4'>
+    <div className='justify-center align-center my-10'>
+      <h1 className='flex justify-center align-center text-3xl font-extrabold py-8'>GALLERY</h1>
+       <div className='flex justify-center align-center flex-wrap gap-4'>
+        
         {printUserData}
        </div>
 
